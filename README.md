@@ -58,6 +58,6 @@ I care about the unglamorous parts that make software trustworthy: role-based ac
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/sachinthana-jayathunga/)
 - ✉️ sachinthanajayathunga777@gmail.com
-- 🌐 [studio.v9xlabs.com](https://studio.v9xlabs.com/) · [loanbook.lk](https://loanbook.lk/)
+
 
 **Open to associate software engineer, backend, full-stack and AI automation roles.**
